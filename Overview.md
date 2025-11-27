@@ -8,7 +8,7 @@ hands-on experience, and inefficiencies in time management.
 This dissertation explores the use of Mixed Reality technologies to improve operator training in industrial
 assembly tasks. By combining spatially aligned holograms, real-time feedback, and hands-free
 interaction, the proposed system aims to reduce training time, enhance learning effectiveness,
-and minimize physical risks for newly hired operators. A custom mixed reality application for the *Microsoft HoloLens* was
+and minimize physical risks for newly hired operators. A custom mixed reality application for the **Microsoft HoloLens** was
 developed using Unity, Vuforia, and Microsoft’s MRTK, guiding users through the step-by-step
 assembly of a wing mirror onto a van door.
 
