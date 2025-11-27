@@ -18,6 +18,7 @@ technical education.
 ## Training Modes
 
 To accommodate different levels of available materials or operator proficiency, three training modes were created:
-• Virtual Training
-• Mixed Training
-• Full Training
+
+- **Virtual Training**
+- **Mixed Training**
+- **Full Training**
