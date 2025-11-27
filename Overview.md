@@ -14,3 +14,10 @@ Feedback is provided via text prompts, offering basic but effective guidance, wi
 to richer interaction modalities. Overall, this work presents a flexible and scalable training
 solution that aligns with the growing interest in immersive technologies within manufacturing and
 technical education.
+
+## Training Modes
+
+To accommodate different levels of available materials or operator proficiency, three training modes were created:
+• Virtual Training
+• Mixed Training
+• Full Training
